@@ -1,3 +1,5 @@
+https://github.com/necolas/idiomatic-css#whitespace
+
 ```
 /* ==================================================================
 /* Section comment
